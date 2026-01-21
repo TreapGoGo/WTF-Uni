@@ -1,0 +1,20 @@
+name: Welcome to WTF-Uni
+
+on:
+  issues:
+    types: [opened]
+
+jobs:
+  welcome:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Add Disclaimer Comment
+        uses: actions/github-script@v6
+        with:
+          script: |
+            github.rest.issues.createComment({
+              issue_number: context.issue.number,
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              body: "👋 感谢您的投稿！\n\n请确保您已阅读 **[免责声明](../DISCLAIMER.md)**。\n\n**Safety First:** 请再次检查是否已对个人隐私信息（姓名、学号等）进行了**打码处理**。\n\n本项目由社区维护，维护者将尽快审核您的内容。感谢您为打破信息不对称做出的贡献！"
+            })

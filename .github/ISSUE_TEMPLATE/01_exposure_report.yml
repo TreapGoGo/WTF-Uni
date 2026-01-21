@@ -1,0 +1,74 @@
+name: 🤬 我要曝光 / Report WTF
+description: 曝光大学的反人类管理或生存环境 / Report outrageous university management or living conditions
+title: "[学校名] 简要描述槽点"
+labels: ["triage-needed"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### 🚨 投稿须知
+        1. 请确保内容真实，**严禁造谣**。
+        2. **严禁开盒**：请务必对具体的人名、手机号等隐私信息打码。
+        3. 提交后即代表您同意本项目以 CC0 协议收录该信息。
+
+  - type: input
+    id: university
+    attributes:
+      label: 🏫 高校名称
+      placeholder: 例如：家里蹲大学
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: 🏷️ 吐槽维度
+      description: 请选择最符合的一个分类（参考 README 的 5 大维度）
+      options:
+        - 🛌 基础生存权 (居住/水电/网络)
+        - 🍔 食物与医疗 (食堂/卫生/校医院)
+        - ⛓️ 行政与自由 (门禁/查寝/形式主义)
+        - 🎓 学业与前途 (实习/转专业/挂科)
+        - 💰 经济与公平 (乱收费/奖助学金)
+        - 🤡 其他逆天行为 (Other)
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 📝 详细描述
+      description: 请详细描述具体情况。是哪里反人类？具体规定是什么？
+      placeholder: 请在此处输入详细内容...
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 📸 证据链接
+      description: 请提供图片、视频或通知截图的链接（推荐使用图床或直接粘贴图片）。**请务必给个人隐私打码！**
+      placeholder: (可选但强烈建议提供，有图才有真相)
+
+  - type: dropdown
+    id: rating
+    attributes:
+      label: 💩 逆天程度评分
+      options:
+        - ⭐ (有点离谱)
+        - ⭐⭐ (很离谱)
+        - ⭐⭐⭐ (非常离谱)
+        - ⭐⭐⭐⭐ (甚至不想承认是母校)
+        - ⭐⭐⭐⭐⭐ (建议直接关闭学校)
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: ✅ 确认
+      options:
+        - label: 我确认所填内容真实，并非恶意抹黑。
+          required: true
+        - label: 我已对所有涉及具体个人的隐私信息（姓名/电话等）进行了打码处理。
+          required: true

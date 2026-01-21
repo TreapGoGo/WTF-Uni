@@ -1,0 +1,56 @@
+name: ⚖️ 申诉与纠错 / Appeal or Correction
+description: 校方澄清、信息更正或撤稿申请 / Official clarification, correction, or removal request
+title: "[申诉/纠错] 关于 [学校名/Issue ID] 的反馈"
+labels: ["appeal", "triage-needed"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### ⚖️ 申诉与纠错通道
+        如果您是校方代表，或发现已收录的信息存在严重失实，请填写此模板。
+        我们遵循“避风港原则”，在核实后将尽快处理。
+
+  - type: input
+    id: target_issue
+    attributes:
+      label: 🎯 目标 Issue ID / 链接
+      placeholder: 例如：#42 或 https://github.com/wtf-uni/issues/42
+    validations:
+      required: true
+
+  - type: dropdown
+    id: request_type
+    attributes:
+      label: 📝 请求类型
+      options:
+        - ℹ️ 信息更正
+        - 📢 官方澄清
+        - 🗑️ 撤稿申请
+    validations:
+      required: true
+
+  - type: textarea
+    id: justification
+    attributes:
+      label: 💡 申诉理由 / 事实依据
+      description: 请详细说明原内容哪里失实，真实情况是怎样的？
+      placeholder: 请在此处陈述事实...
+    validations:
+      required: true
+
+  - type: textarea
+    id: proof
+    attributes:
+      label: 📎 证明材料
+      description: 请提供官方文件、公告链接或其他具有法律效力的证明材料。**校方代表请提供加盖公章的文件扫描件链接。**
+      placeholder: https://...
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: ✅ 确认
+      options:
+        - label: 我代表校方或当事人提交此申诉，并对提供的材料真实性负责。
+          required: true
