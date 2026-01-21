@@ -43,7 +43,7 @@
 * **温控与舒适：** **空调/暖气有没有**、是否有极端天气（如高温）不让开空调的规定、电扇是否摇摇欲坠。
 * **卫生与排泄：** 独立卫浴 vs 公共澡堂（是否有门/帘子保护隐私）、热水供应时长（24h vs 限时抢水）、厕所坑位比例（早起是否需要排队半小时）、洗衣机卫生状况。
 * **能源与网络：** 停水停电频率、**是否高价强制绑定特定运营商宽带**（垄断）、校园网防火墙（是否屏蔽Steam/Github/外网学术资源）、**是否存在“通过断电来管理学生”的行为**。
-* **维修响应：** 报修系统是摆设还是即时响应？。
+* **维修响应：** 报修系统是摆设还是即时响应。
 
 ### 2. 🍔 食物与医疗 (Sustenance & Health)
 
@@ -135,4 +135,4 @@
 
 ### Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=yourusername/WTF-Uni&type=Date)](https://star-history.com/#yourusername/WTF-Uni&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=TreapGoGo/WTF-Uni&type=Date)](https://star-history.com/#TreapGoGo/WTF-Uni&Date)
